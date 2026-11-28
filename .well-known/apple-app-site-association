@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["G25AHMZJ7Y.br.com.navalbattle"],
+        "components": [
+          { "/": "/naval-battle/j/*", "comment": "Desafio da partida por turnos (#140)" }
+        ]
+      }
+    ]
+  }
+}

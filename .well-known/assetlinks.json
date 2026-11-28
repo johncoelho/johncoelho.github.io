@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "aigamesfactory.navalbattleclassic",
+      "sha256_cert_fingerprints": [
+        "98:2A:04:23:CF:62:D7:76:61:34:71:9E:CE:A7:00:39:0B:0F:BD:63:40:78:EF:62:8F:AA:9C:CD:18:9E:2F:4E",
+        "E8:70:55:EE:E3:D4:0A:82:C7:73:9B:2D:45:8A:11:35:02:6B:4B:23:5A:8A:EA:D2:70:50:D5:E6:1A:69:AD:A6"
+      ]
+    }
+  }
+]
