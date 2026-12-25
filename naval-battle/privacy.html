@@ -68,7 +68,7 @@
 <!-- ================================================================== PT -->
 <section id="pt" class="lang" lang="pt-BR">
   <h1>O que este jogo guarda de você</h1>
-  <p class="updated">Última atualização: 30/11/2026</p>
+  <p class="updated">Última atualização: 25/12/2026</p>
 
   <div class="card">
     <p style="margin:0"><strong>Resumo:</strong> sem conta, a sua carreira fica só no aparelho. Com
@@ -112,6 +112,7 @@
     <tr><td>Carreira: patente, XP, estatísticas, camuflagens e cascos, saldo e histórico de dobrões e milhas, passe de temporada, diário e desafio da semana</td><td>a carreira acompanhar você em outro aparelho</td><td>contrato</td><td>Supabase</td><td>enquanto a conta existir</td></tr>
     <tr><td>Partidas online: sala, jogadas, provocações e resultado</td><td>jogar contra outra pessoa</td><td>contrato</td><td>Supabase; o adversário vê as jogadas e o seu nome de guerra</td><td>enquanto a conta existir</td></tr>
     <tr><td>Partidas por turnos com amigo (por link): nomes de guerra dos dois, código do desafio, as duas frotas, os tiros, de quem é a vez, o prazo e o resultado</td><td>jogar com um amigo, cada um na sua hora (casual, sem pontos)</td><td>contrato</td><td>Supabase; o amigo vê os tiros e o seu nome de guerra, e a sua frota só depois do fim</td><td>até 30 dias depois do fim da partida (apagamento diário)</td></tr>
+    <tr><td>Partidas no modo Vs. IA, com a conta ligada: conta, modo, horário de início e fim, resultado, tiros, acertos, navios afundados e turnos, versão do app, e o total de partidas e vitórias</td><td>contar as vitórias para o cofre e as partidas para o prêmio de patente, impor os limites diários e conferir se o resultado é coerente (antifraude)</td><td>contrato (prêmios) e legítimo interesse (limites, antifraude)</td><td>Supabase; só o desenvolvedor lê</td><td>90 dias (apagamento diário); os totais, enquanto a conta existir</td></tr>
     <tr><td>Partidas contra o adversário virtual: conta, modo, nível, nome fictício do adversário (de uma lista do jogo), força sorteada a partir da sua, horário de início e fim, resultado, tiros, acertos, navios afundados e turnos, pontos, dobrões e milhas pagos, versão do app</td><td>pagar as recompensas e os pontos da partida, impor os limites diários e por conta, conferir se o resultado é coerente (antifraude) e medir se o recurso funciona</td><td>contrato (recompensas e pontos) e legítimo interesse (limites, antifraude, medição)</td><td>Supabase; só o desenvolvedor lê</td><td>90 dias (apagamento diário); os pontos ficam no ranking enquanto a conta existir</td></tr>
     <tr><td>Ranking e temporadas: pontos e nome de guerra</td><td>placar geral</td><td>contrato</td><td>Supabase; <strong>o nome de guerra é público</strong> no ranking e na busca por comandantes</td><td>enquanto a conta existir</td></tr>
     <tr><td>Nacionalidade (opcional): a bandeira de um país de uma lista fechada, ou nenhuma (o padrão é “Prefiro não mostrar”). O app sugere o país pela região do idioma do aparelho e só grava se você confirmar; nunca pelo IP</td><td>mostrar a sua bandeira aos adversários</td><td>consentimento</td><td>Supabase; <strong>a bandeira é pública</strong> para quem joga contra você e no ranking</td><td>enquanto a conta existir, ou até você escolher “Prefiro não mostrar”</td></tr>
@@ -222,6 +223,7 @@
 
   <h2>Mudanças nesta política</h2>
   <ul>
+    <li>25/12/2026 — modo Vs. IA: com a conta ligada, passamos a guardar as partidas contra a IA (horário, resultado e números) por 90 dias, e o total de partidas e vitórias, para o cofre de vitórias e o prêmio de patente. Sem conta, nada é enviado.</li>
     <li>30/11/2026 — avisos enviados por push: passamos a apagar o registro dos avisos enviados (tipo, título, texto e data) depois de 30 dias; o token de push continua valendo enquanto a conta existir.</li>
     <li>30/11/2026 — correção: o iPhone recebe notificações push (Apple, APNs, desde a 0.43.0), incluindo o convite diário para jogar, e tem compra de dobrões pela App Store (desde a 0.47.0); os avisos da partida por turnos com amigo levam o nome de guerra do amigo; o token de push e os dados de compra valem para as duas plataformas.</li>
     <li>28/11/2026 — partida por turnos com amigo (por link): guardamos os nomes, as frotas, os tiros, a vez, o prazo e o resultado até 30 dias depois do fim. A página do link não usa cookie nem guarda nada.</li>
@@ -245,7 +247,7 @@
 <!-- ================================================================== EN -->
 <section id="en" class="lang" lang="en">
   <h1>What this game keeps about you</h1>
-  <p class="updated">Last updated: 2026-11-30 · The Portuguese text is the reference version.</p>
+  <p class="updated">Last updated: 2026-12-25 · The Portuguese text is the reference version.</p>
 
   <div class="card">
     <p style="margin:0"><strong>Summary:</strong> without an account, your career stays on your
@@ -289,6 +291,7 @@
     <tr><td>Career: rank, XP, statistics, camouflages and hulls, doubloon and mile balance and history, season pass, daily log and weekly challenge</td><td>keep your career on any device</td><td>contract</td><td>Supabase</td><td>while the account exists</td></tr>
     <tr><td>Online matches: room, moves, taunts and result</td><td>play against another person</td><td>contract</td><td>Supabase; your opponent sees the moves and your war name</td><td>while the account exists</td></tr>
     <tr><td>Turn-based matches with a friend (by link): both war names, challenge code, both fleets, shots, whose turn it is, the deadline and the result</td><td>play with a friend, each at their own time (casual, no points)</td><td>contract</td><td>Supabase; your friend sees the shots and your war name, and your fleet only after the end</td><td>up to 30 days after the match ends (daily deletion)</td></tr>
+    <tr><td>Vs. AI matches while signed in: account, mode, start and end time, result, shots, hits, ships sunk and turns, app version, and your total matches and wins</td><td>count wins toward the chest and matches toward rank rewards, enforce daily limits and check that the result is consistent (anti-fraud)</td><td>contract (rewards) and legitimate interest (limits, anti-fraud)</td><td>Supabase; only the developer reads it</td><td>90 days (daily deletion); the totals, while the account exists</td></tr>
     <tr><td>Matches against the virtual opponent: account, mode, level, the opponent's fictional name (from a list in the game), a strength drawn from yours, start and end time, result, shots, hits, ships sunk and turns, points, doubloons and miles paid, app version</td><td>pay the match rewards and points, enforce daily and per-account limits, check that the result is consistent (anti-fraud) and measure whether the feature works</td><td>contract (rewards and points) and legitimate interest (limits, anti-fraud, measurement)</td><td>Supabase; only the developer reads it</td><td>90 days (daily deletion); points stay in the ranking while the account exists</td></tr>
     <tr><td>Ranking and seasons: points and war name</td><td>global scoreboard</td><td>contract</td><td>Supabase; <strong>your war name is public</strong> in the ranking and in commander search</td><td>while the account exists</td></tr>
     <tr><td>Nationality (optional): the flag of a country from a closed list, or none (the default is “Prefer not to show”). The app suggests the country from your device language region and only saves it after you confirm; never from your IP</td><td>show your flag to opponents</td><td>consent</td><td>Supabase; <strong>the flag is public</strong> to whoever plays against you and in the ranking</td><td>while the account exists, or until you choose “Prefer not to show”</td></tr>
@@ -397,6 +400,7 @@
 
   <h2>Changes to this policy</h2>
   <ul>
+    <li>2026-12-25 — Vs. AI mode: while you are signed in, we now keep your matches against the AI (time, result and numbers) for 90 days, and your total matches and wins, for the win chest and rank rewards. Without an account, nothing is sent.</li>
     <li>2026-11-30 — push notices sent: we now delete the record of notices sent (type, title, text and date) after 30 days; the push token remains valid while the account exists.</li>
     <li>2026-11-30 — correction: the iPhone receives push notifications (Apple, APNs, since 0.43.0), including the daily invitation to play, and has doubloon purchases through the App Store (since 0.47.0); the alerts of turn-based matches with a friend carry the friend's call sign; the push token and purchase data apply to both platforms.</li>
     <li>2026-11-28 — turn-based matches with a friend (by link): we keep the names, fleets, shots, turn, deadline and result for up to 30 days after the end. The link page uses no cookie and stores nothing.</li>
@@ -420,7 +424,7 @@
 <!-- ================================================================== ES -->
 <section id="es" class="lang" lang="es">
   <h1>Qué guarda este juego sobre ti</h1>
-  <p class="updated">Última actualización: 30/11/2026 · El texto en portugués es la versión de referencia.</p>
+  <p class="updated">Última actualización: 25/12/2026 · El texto en portugués es la versión de referencia.</p>
 
   <div class="card">
     <p style="margin:0"><strong>Resumen:</strong> sin cuenta, tu carrera queda solo en el
@@ -465,6 +469,7 @@
     <tr><td>Carrera: rango, XP, estadísticas, camuflajes y cascos, saldo e historial de doblones y millas, pase de temporada, diario y desafío semanal</td><td>que la carrera te acompañe en otro dispositivo</td><td>contrato</td><td>Supabase</td><td>mientras exista la cuenta</td></tr>
     <tr><td>Partidas en línea: sala, jugadas, provocaciones y resultado</td><td>jugar contra otra persona</td><td>contrato</td><td>Supabase; tu rival ve las jugadas y tu nombre de guerra</td><td>mientras exista la cuenta</td></tr>
     <tr><td>Partidas por turnos con un amigo (por enlace): nombres de guerra de los dos, código del desafío, las dos flotas, los disparos, de quién es el turno, el plazo y el resultado</td><td>jugar con un amigo, cada uno a su hora (casual, sin puntos)</td><td>contrato</td><td>Supabase; tu amigo ve los disparos y tu nombre de guerra, y tu flota solo después del final</td><td>hasta 30 días después del final de la partida (borrado diario)</td></tr>
+    <tr><td>Partidas en el modo Vs. IA, con sesión iniciada: cuenta, modo, hora de inicio y fin, resultado, disparos, aciertos, barcos hundidos y turnos, versión de la app, y el total de partidas y victorias</td><td>contar las victorias para el cofre y las partidas para el premio de rango, aplicar los límites diarios y comprobar que el resultado sea coherente (antifraude)</td><td>contrato (premios) e interés legítimo (límites, antifraude)</td><td>Supabase; solo el desarrollador lo lee</td><td>90 días (borrado diario); los totales, mientras exista la cuenta</td></tr>
     <tr><td>Partidas contra el adversario virtual: cuenta, modo, nivel, nombre ficticio del adversario (de una lista del juego), fuerza sorteada a partir de la tuya, hora de inicio y fin, resultado, disparos, aciertos, barcos hundidos y turnos, puntos, doblones y millas pagados, versión de la app</td><td>pagar las recompensas y los puntos de la partida, aplicar los límites diarios y por cuenta, comprobar que el resultado sea coherente (antifraude) y medir si la función sirve</td><td>contrato (recompensas y puntos) e interés legítimo (límites, antifraude, medición)</td><td>Supabase; solo el desarrollador lo lee</td><td>90 días (borrado diario); los puntos siguen en el ranking mientras exista la cuenta</td></tr>
     <tr><td>Registro diario de actividad: solo la cuenta y el día en que abriste el juego con sesión iniciada (sin hora, dispositivo ni contenido); abrir la app cuenta igual, juegues contra una persona o contra el adversario virtual</td><td>medir cuántos jugadores vuelven y mejorar el juego</td><td>interés legítimo</td><td>Supabase; solo el desarrollador lee, y solo en totales de grupos de 5 o más cuentas</td><td>90 días</td></tr>
     <tr><td>Contadores de uso: cuántas veces ocurre cada acción (abrir la tienda, compartir una invitación, terminar la primera partida (y cómo terminó: ganó, perdió o salió), tocar la tarjeta al final de la primera partida, solicitud de valoración, abrir una notificación) por día y por plataforma. Desde el 30/11/2026 (versión 0.49.5) también cuenta, incluso para quien juega sin cuenta: la primera apertura de la app, la elección en la pantalla de bienvenida (jugar como invitado o entrar), el primer inicio de sesión exitoso y el final de la primera partida como invitado, cada uno una vez por instalación. Sin cuenta, dispositivo, hora ni texto: el servidor solo suma 1 al contador, y las cuentas de prueba e internas quedan fuera</td><td>medir qué ayuda al jugador a volver y mejorar el juego</td><td>interés legítimo</td><td>Supabase; solo el desarrollador lo lee, y solo en totales de 5 o más</td><td>365 días</td></tr>
@@ -577,6 +582,7 @@
 
   <h2>Cambios en esta política</h2>
   <ul>
+    <li>25/12/2026 — modo Vs. IA: con sesión iniciada, ahora guardamos las partidas contra la IA (hora, resultado y números) por 90 días, y el total de partidas y victorias, para el cofre de victorias y el premio de rango. Sin cuenta, no se envía nada.</li>
     <li>30/11/2026 — avisos enviados por push: pasamos a borrar el registro de los avisos enviados (tipo, título, texto y fecha) después de 30 días; el token de push sigue vigente mientras exista la cuenta.</li>
     <li>30/11/2026 — corrección: el iPhone recibe notificaciones push (Apple, APNs, desde la 0.43.0), incluida la invitación diaria para jugar, y tiene compra de doblones por la App Store (desde la 0.47.0); los avisos de las partidas por turnos con un amigo llevan el nombre de guerra del amigo; el token de push y los datos de compra valen para las dos plataformas.</li>
     <li>28/11/2026 — partidas por turnos con un amigo (por enlace): guardamos los nombres, las flotas, los disparos, el turno, el plazo y el resultado hasta 30 días después del final. La página del enlace no usa cookies ni guarda nada.</li>
