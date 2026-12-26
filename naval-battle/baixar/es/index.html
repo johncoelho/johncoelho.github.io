@@ -3,22 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Naval Battle — descarga el juego</title>
-<meta name="description" content="Descarga Naval Battle, el juego de batalla naval en línea para Android (Google Play) y iPhone (App Store).">
+<title>Batalla Naval Arcade — descarga el juego</title>
+<meta name="description" content="Descarga Batalla Naval Arcade, el juego de batalla naval en línea para Android (Google Play) y iPhone (App Store).">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://johncoelho.github.io/naval-battle/baixar/es/">
 <link rel="alternate" hreflang="pt-BR" href="https://johncoelho.github.io/naval-battle/baixar">
 <link rel="alternate" hreflang="en" href="https://johncoelho.github.io/naval-battle/baixar/en/">
 <link rel="alternate" hreflang="es" href="https://johncoelho.github.io/naval-battle/baixar/es/">
 <link rel="alternate" hreflang="x-default" href="https://johncoelho.github.io/naval-battle/baixar">
-<meta property="og:title" content="Naval Battle — descarga el juego">
-<meta property="og:description" content="Descarga Naval Battle, el juego de batalla naval en línea para Android (Google Play) y iPhone (App Store).">
+<meta property="og:title" content="Batalla Naval Arcade — descarga el juego">
+<meta property="og:description" content="Descarga Batalla Naval Arcade, el juego de batalla naval en línea para Android (Google Play) y iPhone (App Store).">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://johncoelho.github.io/naval-battle/baixar/es/">
 <meta property="og:locale" content="es_LA">
-<meta property="og:image" content="https://johncoelho.github.io/naval-battle/media/feature-graphic-1024x500.png">
-<meta name="theme-color" content="#080B07">
-<link rel="icon" href="../../media/icon-512.png" type="image/png">
+<meta property="og:image" content="https://johncoelho.github.io/naval-battle/media/arcade/arcade-feature-es-1024x500.png">
+<meta name="theme-color" content="#070A1E">
 <script>
 /* Redireciona na hora conforme o aparelho. Sem cookie, sem armazenamento, sem pixel:
    só repassa os utm_* e o src da URL como referrer da Play. Sem JS ou desktop, os botões abaixo valem. */
@@ -42,6 +41,7 @@
   else if (android) location.replace(play);
 })();
 </script>
+<link rel="icon" href="../../media/arcade/arcade-icon-512.png" type="image/png">
 <style>
   :root{--bg:#080B07;--surface2:#161C10;--line:#2B3520;--ink:#EFF2E4;--inkSoft:#B4C0A4;--muted:#6B7760;
     --amber:#E6AC3F;--amberStrong:#FFC95C;--amberInk:#1A1204;
@@ -62,10 +62,29 @@
   small{display:block;margin-top:20px;font-family:var(--mono);font-size:11px;color:var(--muted)}
   small a{color:var(--inkSoft)}
 </style>
+
+<style id="mare">
+  @font-face{font-family:'NavalPixel';src:url('../../media/arcade/NavalPixel.ttf') format('truetype');font-display:swap}
+  :root{--bg:#070A1E;--surface:#0E1638;--surface2:#141F4A;--surface3:#1C2A60;--line:#2B3A78;--lineSoft:#1D2857;
+    --grid:rgba(84,112,200,.28);--ink:#F2F6FF;--inkSoft:#A9B8E8;--muted:#8C99C6;--green:#1FA89E;--greenBright:#3CF0E0;
+    --amber:#E8FF5A;--amberStrong:#E8FF5A;--amberInk:#070A1E;--sans:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+    --mono:'NavalPixel',ui-monospace,monospace}
+  @media (prefers-color-scheme:light){:root{--bg:#C3EEFA;--surface:#DDFBF2;--surface2:#BFF0E6;--surface3:#E8FF5A;--line:#0B1447;
+    --lineSoft:#17306B;--grid:rgba(14,110,149,.3);--ink:#0B1447;--inkSoft:#17306B;--muted:#2C3F73;--green:#0A6E68;
+    --greenBright:#045A56;--amber:#E8FF5A;--amberStrong:#7A2E00;--amberInk:#0B1447}}
+  body{background:var(--bg)!important;color:var(--ink)}
+  header{background:var(--surface)!important}
+  h1,h2,h3,.brand,.btn,.tag,.eyebrow{font-family:'NavalPixel',ui-monospace,monospace!important;font-weight:400!important}
+  .btn,.card,.install{box-shadow:4px 4px 0 var(--lineSoft)}
+  .btn-primary,.btn-primary:hover{background:#E8FF5A!important;color:#070A1E!important;border-color:#0B1447!important}
+  img[src*="media/arcade/"]{image-rendering:pixelated}
+  .brand img{width:26px;height:26px}
+  .banner{display:block;width:100%;height:auto;border:3px solid var(--line)}
+</style>
 </head>
 <body>
 <main class="wrap">
-  <p class="eyebrow">Naval Battle</p>
+  <p class="eyebrow">Batalla Naval Arcade</p>
   <h1>Descarga el juego</h1>
   <p>Batalla naval en línea, en Android y iPhone.</p>
   <a class="btn btn-primary" id="play" href="https://play.google.com/store/apps/details?id=aigamesfactory.navalbattleclassic">Android · Google Play</a>

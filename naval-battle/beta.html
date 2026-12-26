@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Seja beta tester — Naval Battle</title>
-<meta name="description" content="Entre no teste fechado do Naval Battle no Android em três passos: cadastre o e-mail da sua Google Conta, aguarde a liberação e instale pela Play Store.">
-<meta name="theme-color" content="#080B07">
-<meta property="og:title" content="Seja beta tester do Naval Battle">
-<meta property="og:description" content="Três passos para jogar o Naval Battle antes de todo mundo: cadastre o e-mail, aguarde a liberação e instale pela Play Store.">
+<title>Seja beta tester — Batalha Naval Arcade</title>
+<meta name="description" content="Entre no teste fechado do Batalha Naval Arcade no Android em três passos: cadastre o e-mail da sua Google Conta, aguarde a liberação e instale pela Play Store.">
+<meta name="theme-color" content="#070A1E">
+<meta property="og:title" content="Seja beta tester do Batalha Naval Arcade">
+<meta property="og:description" content="Três passos para jogar o Batalha Naval Arcade antes de todo mundo: cadastre o e-mail, aguarde a liberação e instale pela Play Store.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://johncoelho.github.io/naval-battle/beta.html">
-<meta property="og:image" content="https://johncoelho.github.io/naval-battle/media/feature-graphic-1024x500.png">
-<link rel="icon" href="media/icon-512.png" type="image/png">
+<meta property="og:image" content="https://johncoelho.github.io/naval-battle/media/arcade/arcade-feature-pt-1024x500.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="icon" href="media/arcade/arcade-icon-512.png" type="image/png">
 <style>
   :root{
     --bg:#080B07; --surface:#101509; --surface2:#161C10; --surface3:#1F2717;
@@ -87,11 +87,30 @@
   @media (max-width:520px){ .step{padding:18px 16px 18px 64px} .step::before{left:16px;top:18px;width:32px;height:32px} }
   @media (prefers-reduced-motion: no-preference){ .step{transition:border-color .2s,background .2s} }
 </style>
+
+<style id="mare">
+  @font-face{font-family:'NavalPixel';src:url('media/arcade/NavalPixel.ttf') format('truetype');font-display:swap}
+  :root{--bg:#070A1E;--surface:#0E1638;--surface2:#141F4A;--surface3:#1C2A60;--line:#2B3A78;--lineSoft:#1D2857;
+    --grid:rgba(84,112,200,.28);--ink:#F2F6FF;--inkSoft:#A9B8E8;--muted:#8C99C6;--green:#1FA89E;--greenBright:#3CF0E0;
+    --amber:#E8FF5A;--amberStrong:#E8FF5A;--amberInk:#070A1E;--sans:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+    --mono:'NavalPixel',ui-monospace,monospace}
+  @media (prefers-color-scheme:light){:root{--bg:#C3EEFA;--surface:#DDFBF2;--surface2:#BFF0E6;--surface3:#E8FF5A;--line:#0B1447;
+    --lineSoft:#17306B;--grid:rgba(14,110,149,.3);--ink:#0B1447;--inkSoft:#17306B;--muted:#2C3F73;--green:#0A6E68;
+    --greenBright:#045A56;--amber:#E8FF5A;--amberStrong:#7A2E00;--amberInk:#0B1447}}
+  body{background:var(--bg)!important;color:var(--ink)}
+  header{background:var(--surface)!important}
+  h1,h2,h3,.brand,.btn,.tag,.eyebrow{font-family:'NavalPixel',ui-monospace,monospace!important;font-weight:400!important}
+  .btn,.card,.install{box-shadow:4px 4px 0 var(--lineSoft)}
+  .btn-primary,.btn-primary:hover{background:#E8FF5A!important;color:#070A1E!important;border-color:#0B1447!important}
+  img[src*="media/arcade/"]{image-rendering:pixelated}
+  .brand img{width:26px;height:26px}
+  .banner{display:block;width:100%;height:auto;border:3px solid var(--line)}
+</style>
 </head>
 <body>
 <header>
   <div class="wrap bar">
-    <a class="brand" href="./"><img src="media/icon-512.png" alt="">Naval Battle</a>
+    <a class="brand" href="./"><img src="media/arcade/arcade-icon-512.png" alt="">Batalha Naval Arcade</a>
     <a class="back" href="./">← Voltar ao site</a>
   </div>
 </header>
@@ -100,7 +119,7 @@
   <section class="hero">
     <p class="eyebrow">Teste fechado · Android</p>
     <h1>Seja <span>beta tester</span></h1>
-    <p class="lede">Jogue o Naval Battle antes de todo mundo e ajude a deixar o jogo melhor.
+    <p class="lede">Jogue o Batalha Naval Arcade antes de todo mundo e ajude a deixar o jogo melhor.
       São três passos, e o mais demorado é esperar a liberação — normalmente no mesmo dia.</p>
   </section>
 
@@ -136,7 +155,7 @@
       <p>Com a liberação feita, abra o link abaixo <b style="color:var(--ink)">no celular</b>,
         toque em <b style="color:var(--ink)">Participar do teste</b> e depois em
         <b style="color:var(--ink)">Instalar</b>. O jogo aparece como
-        “Naval Battle Classic (acesso antecipado)”.</p>
+        “Batalha Naval Arcade (acesso antecipado)”.</p>
       <a class="btn off" id="instalar" aria-disabled="true"
          href="https://play.google.com/apps/testing/aigamesfactory.navalbattleclassic"
          target="_blank" rel="noopener">Entrar no teste e instalar</a>
@@ -176,7 +195,7 @@
 
 <footer>
   <div class="wrap">
-    Naval Battle · <a href="./">Página do jogo</a> · <a href="./privacy.html">Privacidade</a>
+    Batalha Naval Arcade · <a href="./">Página do jogo</a> · <a href="./privacy.html">Privacidade</a>
   </div>
 </footer>
 

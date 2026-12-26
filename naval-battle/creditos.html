@@ -3,14 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Naval Battle — créditos de áudio</title>
-<meta name="description" content="Créditos dos efeitos sonoros e da trilha do Naval Battle.">
-<meta name="theme-color" content="#080B07">
+<title>Batalha Naval Arcade — créditos de áudio</title>
+<meta name="description" content="Créditos dos efeitos sonoros e da trilha do Batalha Naval Arcade.">
+<meta name="theme-color" content="#070A1E">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap">
 
+<link rel="icon" href="media/arcade/arcade-icon-512.png" type="image/png">
 <style>
   :root{
     --bg:#080B07; --surface:#101509; --surface2:#161C10; --surface3:#1F2717;
@@ -39,10 +40,29 @@
   code{font-family:var(--mono);background:var(--surface3);padding:1px 5px;font-size:13px;color:var(--ink)}
 
 </style>
+
+<style id="mare">
+  @font-face{font-family:'NavalPixel';src:url('media/arcade/NavalPixel.ttf') format('truetype');font-display:swap}
+  :root{--bg:#070A1E;--surface:#0E1638;--surface2:#141F4A;--surface3:#1C2A60;--line:#2B3A78;--lineSoft:#1D2857;
+    --grid:rgba(84,112,200,.28);--ink:#F2F6FF;--inkSoft:#A9B8E8;--muted:#8C99C6;--green:#1FA89E;--greenBright:#3CF0E0;
+    --amber:#E8FF5A;--amberStrong:#E8FF5A;--amberInk:#070A1E;--sans:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+    --mono:'NavalPixel',ui-monospace,monospace}
+  @media (prefers-color-scheme:light){:root{--bg:#C3EEFA;--surface:#DDFBF2;--surface2:#BFF0E6;--surface3:#E8FF5A;--line:#0B1447;
+    --lineSoft:#17306B;--grid:rgba(14,110,149,.3);--ink:#0B1447;--inkSoft:#17306B;--muted:#2C3F73;--green:#0A6E68;
+    --greenBright:#045A56;--amber:#E8FF5A;--amberStrong:#7A2E00;--amberInk:#0B1447}}
+  body{background:var(--bg)!important;color:var(--ink)}
+  header{background:var(--surface)!important}
+  h1,h2,h3,.brand,.btn,.tag,.eyebrow{font-family:'NavalPixel',ui-monospace,monospace!important;font-weight:400!important}
+  .btn,.card,.install{box-shadow:4px 4px 0 var(--lineSoft)}
+  .btn-primary,.btn-primary:hover{background:#E8FF5A!important;color:#070A1E!important;border-color:#0B1447!important}
+  img[src*="media/arcade/"]{image-rendering:pixelated}
+  .brand img{width:26px;height:26px}
+  .banner{display:block;width:100%;height:auto;border:3px solid var(--line)}
+</style>
 </head>
 <body>
 <div class="wrap">
-  <p class="eyebrow">Naval Battle</p>
+  <p class="eyebrow">Batalha Naval Arcade</p>
   <h1>Créditos de áudio</h1>
 
   <h2>Efeitos</h2>
@@ -63,7 +83,7 @@
     <li>Ambiente do mar no combate: sintetizado para o jogo.</li>
   </ul>
 
-  <a class="back" href="./">← Voltar para o Naval Battle</a>
+  <a class="back" href="./">← Voltar para o Batalha Naval Arcade</a>
 </div>
 </body>
 </html>
