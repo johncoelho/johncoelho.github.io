@@ -161,9 +161,13 @@
     --grid:rgba(84,112,200,.28);--ink:#F2F6FF;--inkSoft:#A9B8E8;--muted:#8C99C6;--green:#1FA89E;--greenBright:#3CF0E0;
     --amber:#E8FF5A;--amberStrong:#E8FF5A;--amberInk:#070A1E;--sans:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
     --mono:'NavalPixel',ui-monospace,monospace}
-  @media (prefers-color-scheme:light){:root{--bg:#C3EEFA;--surface:#DDFBF2;--surface2:#BFF0E6;--surface3:#E8FF5A;--line:#0B1447;
+  /* claro: pelo aparelho, ou pela escolha no alternador (data-theme) */
+  @media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#C3EEFA;--surface:#DDFBF2;--surface2:#BFF0E6;--surface3:#E8FF5A;--line:#0B1447;
     --lineSoft:#17306B;--grid:rgba(14,110,149,.3);--ink:#0B1447;--inkSoft:#17306B;--muted:#2C3F73;--green:#0A6E68;
     --greenBright:#045A56;--amber:#E8FF5A;--amberStrong:#7A2E00;--amberInk:#0B1447}}
+  :root[data-theme="light"]{--bg:#C3EEFA;--surface:#DDFBF2;--surface2:#BFF0E6;--surface3:#E8FF5A;--line:#0B1447;
+    --lineSoft:#17306B;--grid:rgba(14,110,149,.3);--ink:#0B1447;--inkSoft:#17306B;--muted:#2C3F73;--green:#0A6E68;
+    --greenBright:#045A56;--amber:#E8FF5A;--amberStrong:#7A2E00;--amberInk:#0B1447}
   body{background:var(--bg)!important;color:var(--ink)}
   header{background:var(--surface)!important}
   h1,h2,h3,.brand,.btn,.tag,.eyebrow{font-family:'NavalPixel',ui-monospace,monospace!important;font-weight:400!important}
@@ -172,7 +176,22 @@
   img[src*="media/arcade/"]{image-rendering:pixelated}
   .brand img{width:26px;height:26px}
   .banner{display:block;width:100%;height:auto;border:3px solid var(--line)}
+  .theme{display:inline-flex;flex:none;border:2px solid var(--line);background:var(--surface2)}
+  .theme[hidden]{display:none}
+  .theme button{font:11px 'NavalPixel',ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;
+    background:none;border:0;color:var(--ink);padding:8px 10px;cursor:pointer}
+  .theme button[aria-pressed="true"]{background:#E8FF5A;color:#070A1E}
+  .theme button:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+  .bar{gap:12px}
+  .theme-gallery{margin-top:16px}
+  .theme-gallery button{font-size:13px;padding:11px 18px}
+  @media (max-width:980px){ .navlinks{display:none} }
+  @media (max-width:420px){ .brand{font-size:13px;gap:8px} .theme button{padding:8px 7px;font-size:10px} }
 </style>
+<script>
+  // aplica a escolha guardada antes de desenhar a página
+  try{var t=localStorage.getItem('nb-tema');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}
+</script>
 </head>
 <body>
 
@@ -190,6 +209,10 @@
       <a href="#telas">Telas</a>
       <a href="#baixar">Baixar</a>
     </nav>
+    <div class="theme" role="group" aria-label="Tema das telas do jogo" hidden>
+        <button type="button" data-set-theme="light" aria-pressed="false">Claro</button>
+        <button type="button" data-set-theme="dark" aria-pressed="false">Escuro</button>
+      </div>
   </div>
 </header>
 
@@ -222,7 +245,7 @@
     </div>
 
     <figure class="hero-shot">
-      <img src="media/arcade/02-batalha.webp" width="720" height="1280"
+      <img data-shot="02-batalha" src="media/arcade/02-batalha.webp" width="720" height="1280"
            alt="Captura da batalha tática no visual arcade" fetchpriority="high">
       <figcaption>Captura de tela do jogo</figcaption>
     </figure>
@@ -327,21 +350,25 @@
   <div class="wrap">
     <div class="sechead">
       <h2>Veja o jogo</h2>
-      <p>Capturas reais do visual arcade.</p>
+      <p>Capturas reais do visual arcade, nos temas claro e escuro.</p>
+      <div class="theme theme-gallery" role="group" aria-label="Tema das telas do jogo" hidden>
+        <button type="button" data-set-theme="light" aria-pressed="false">Claro</button>
+        <button type="button" data-set-theme="dark" aria-pressed="false">Escuro</button>
+      </div>
     </div>
     <img class="banner" src="media/arcade/arcade-feature-pt-1024x500.png" width="1024" height="500" alt="Batalha Naval Arcade" loading="lazy">
     <div class="screens" style="margin-top:24px">
-      <figure class="capture"><img src="media/arcade/01-inicio.webp" width="720" height="1280" loading="lazy" alt="Tela inicial com a frota em pixel e os modos de jogo">
+      <figure class="capture"><img data-shot="01-inicio" src="media/arcade/01-inicio.webp" width="720" height="1280" loading="lazy" alt="Tela inicial com a frota em pixel e os modos de jogo">
         <figcaption><b>Início</b><span>Sua frota navegando e todos os modos à mão.</span></figcaption></figure>
-      <figure class="capture"><img src="media/arcade/02-batalha.webp" width="720" height="1280" loading="lazy" alt="Batalha tática com acertos na carta inimiga">
+      <figure class="capture"><img data-shot="02-batalha" src="media/arcade/02-batalha.webp" width="720" height="1280" loading="lazy" alt="Batalha tática com acertos na carta inimiga">
         <figcaption><b>Combate</b><span>Carta inimiga em cima, sua frota e habilidades embaixo.</span></figcaption></figure>
-      <figure class="capture"><img src="media/arcade/03-especiais.webp" width="720" height="1280" loading="lazy" alt="Varredura de uma linha da carta inimiga">
+      <figure class="capture"><img data-shot="03-especiais" src="media/arcade/03-especiais.webp" width="720" height="1280" loading="lazy" alt="Varredura de uma linha da carta inimiga">
         <figcaption><b>Habilidades</b><span>Sonar, radar, tiro duplo e fumaça.</span></figcaption></figure>
-      <figure class="capture"><img src="media/arcade/04-modos.webp" width="720" height="1280" loading="lazy" alt="Escolha entre os modos Clássico e Tático">
+      <figure class="capture"><img data-shot="04-modos" src="media/arcade/04-modos.webp" width="720" height="1280" loading="lazy" alt="Escolha entre os modos Clássico e Tático">
         <figcaption><b>Clássico ou Tático</b><span>Escolha o modo antes de cada partida.</span></figcaption></figure>
-      <figure class="capture"><img src="media/arcade/05-estaleiro.webp" width="720" height="1280" loading="lazy" alt="Estaleiro com a frota em pixel">
+      <figure class="capture"><img data-shot="05-estaleiro" src="media/arcade/05-estaleiro.webp" width="720" height="1280" loading="lazy" alt="Estaleiro com a frota em pixel">
         <figcaption><b>Estaleiro</b><span>Linhas de casco e camuflagens.</span></figcaption></figure>
-      <figure class="capture"><img src="media/arcade/06-camuflagens.webp" width="720" height="1280" loading="lazy" alt="Loja com camuflagens da frota">
+      <figure class="capture"><img data-shot="06-camuflagens" src="media/arcade/06-camuflagens.webp" width="720" height="1280" loading="lazy" alt="Loja com camuflagens da frota">
         <figcaption><b>Loja do Arsenal</b><span>Camuflagens e oferta do dia.</span></figcaption></figure>
     </div>
   </div>
@@ -412,6 +439,35 @@
     </div>
   </div>
 </footer>
+
+<script>
+(function(){
+  var root=document.documentElement, mq=window.matchMedia('(prefers-color-scheme: light)');
+  function atual(){ return root.dataset.theme || (mq.matches?'light':'dark'); }
+  function pintar(){
+    var t=atual();
+    document.querySelectorAll('img[data-shot]').forEach(function(img){
+      var src='media/arcade/'+img.dataset.shot+(t==='dark'?'-escuro':'')+'.webp';
+      if(img.getAttribute('src')!==src) img.setAttribute('src',src);
+    });
+    document.querySelectorAll('[data-set-theme]').forEach(function(b){
+      b.setAttribute('aria-pressed',String(b.dataset.setTheme===t));
+    });
+    var meta=document.querySelector('meta[name="theme-color"]');
+    if(meta) meta.content=t==='dark'?'#070A1E':'#C3EEFA';
+  }
+  document.querySelectorAll('.theme').forEach(function(g){ g.hidden=false; });
+  document.querySelectorAll('[data-set-theme]').forEach(function(b){
+    b.addEventListener('click',function(){
+      root.dataset.theme=b.dataset.setTheme;
+      try{ localStorage.setItem('nb-tema',b.dataset.setTheme); }catch(e){}
+      pintar();
+    });
+  });
+  mq.addEventListener('change',pintar);
+  pintar();
+})();
+</script>
 
 </body>
 </html>
